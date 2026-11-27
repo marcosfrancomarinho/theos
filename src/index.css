@@ -1,0 +1,51 @@
+@import 'tailwindcss';
+@theme {
+  --font-serif: 'Chakra Petch', 'Manrope Local', sans-serif;
+}
+
+@font-face {
+  font-family: 'Manrope Local';
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url('@fontsource-variable/manrope/files/manrope-latin-wght-normal.woff2') format('woff2');
+}
+
+:root {
+  font-family: 'Manrope Local', system-ui, sans-serif;
+  color: #edece7;
+  background: #080d15;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  color-scheme: dark;
+}
+body {
+  margin: 0;
+  min-width: 320px;
+}
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+button {
+  cursor: pointer;
+}
+a {
+  text-decoration: none;
+}
+:focus-visible {
+  outline: 2px solid #ddc79a;
+  outline-offset: 5px;
+}
+main:focus {
+  outline: none;
+}
+::selection {
+  background: #bba67b;
+  color: #080d15;
+}
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 2rem;
+}
