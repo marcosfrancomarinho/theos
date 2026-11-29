@@ -1,11 +1,10 @@
 export type AstroImage = { src: string; alt: string; caption: string; source: string };
-export type Discovery = { label: string; text: string };
 export type PlanetCalculation = {
   title: string; description: string;
   galaxyOptions: { label: string; value: string }[];
   planetsPerGalaxy: string; planetsPerGalaxyLabel: string; note: string; conclusion?: string;
 };
-export type Chapter = { title: string; slug: string; body: string; image: AstroImage; discoveries?: Discovery[]; calculation?: PlanetCalculation | null };
+export type Chapter = { title: string; slug: string; body: string; image: AstroImage; calculation?: PlanetCalculation | null };
 export type Publication = {
   title: string;
   subtitle: string;
@@ -21,7 +20,6 @@ export type Publication = {
   chapterImages: AstroImage[];
   chapterCalculations?: (PlanetCalculation | null)[];
   chapterRedirects?: Record<string, string>;
-  chapterDiscoveries?: Discovery[][];
   chapters: Chapter[];
   ending: string;
   introduction: string;
@@ -51,7 +49,6 @@ export const publications: Publication[] = Object.values(files)
       body: text.slice(heading.index! + heading[0].length, headings[index + 1]?.index ?? text.length).trim(),
       image: metadata.chapterImages[index],
       calculation: metadata.chapterCalculations?.[index],
-      discoveries: metadata.chapterDiscoveries?.[index],
     }));
     if (!chapters.length || chapters.some((c) => !c.image)) throw new Error('Capítulos ou imagens ausentes');
     return { ...metadata, chapters, ending, introduction, minutes: readingMinutes(`${text}\n${ending}`) };

@@ -15,32 +15,32 @@
   ],
   "featured": true,
   "status": "Publicado",
-  "cover": "/images/deus-e-universo.png",
+  "cover": "/images/deus-e-universo.webp",
   "coverCaption": "Deus e o universo · ilustração artística criada com IA, não é uma fotografia astronômica",
   "chapterImages": [
     {
-      "src": "/images/universo-imensidao.png",
+      "src": "/images/universo-imensidao.webp",
       "alt": "Ilustração de inúmeras galáxias douradas e azuladas em diferentes distâncias, cercadas por luz violeta e laranja",
       "caption": "Imensidão do universo · ilustração artística criada com IA",
-      "source": "/images/universo-imensidao.png"
+      "source": "/images/universo-imensidao.webp"
     },
     {
-      "src": "/images/terra-noite-e-aurora.png",
-      "alt": "A Terra vista de perto, com luzes das cidades, auroras verdes e violetas e o brilho dourado do nascer do Sol",
-      "caption": "Nossa pequena casa · ilustração artística criada com IA",
-      "source": "/images/terra-noite-e-aurora.png"
+      "src": "/images/terra-guerra-e-sofrimento.webp",
+      "alt": "Representação simbólica da Terra com cidades devastadas pela guerra, fumaça e silhuetas de pessoas em sofrimento, com o mal contido dentro do planeta por um limite de luz",
+      "caption": "Guerra, dor e sofrimento contidos na Terra · representação simbólica criada com IA",
+      "source": "/images/terra-guerra-e-sofrimento.webp"
     },
     {
-      "src": "/images/deus-e-terra.png",
-      "alt": "Representação simbólica das mãos de Deus acolhendo a Terra em meio a galáxias e nebulosas coloridas",
-      "caption": "A criação em suas mãos · ilustração artística criada com IA, não é uma fotografia astronômica",
-      "source": "/images/deus-e-terra.png"
+      "src": "/images/jesus-voltando.webp",
+      "alt": "Representação artística de Jesus retornando entre nuvens iluminadas, de vestes brancas e braços abertos, sobre o horizonte da Terra",
+      "caption": "A volta de Jesus · representação artística criada com IA",
+      "source": "/images/jesus-voltando.webp"
     },
     {
-      "src": "/images/horizonte-da-eternidade.png",
+      "src": "/images/horizonte-da-eternidade.webp",
       "alt": "Duas pessoas diante de um horizonte luminoso de galáxias e estrelas, em uma representação artística da esperança",
       "caption": "Horizontes da eternidade · ilustração artística criada com IA",
-      "source": "/images/horizonte-da-eternidade.png"
+      "source": "/images/horizonte-da-eternidade.webp"
     }
   ],
   "coverAlt": "Representação artística de Deus formado por luz e nebulosas, com uma galáxia sobre a mão aberta",
@@ -63,16 +63,8 @@
   "chapterCalculations": [
     {
       "title": "Quantos planetas poderiam existir?",
-      "description": "Imagine 100 bilhões de planetas em cada galáxia. Escolha quantas galáxias vamos juntar e veja o total.",
+      "description": "Para imaginar essa grandeza, usamos uma estimativa de 2 trilhões de galáxias e supomos 100 bilhões de planetas em cada uma.",
       "galaxyOptions": [
-        {
-          "label": "100 bilhões",
-          "value": "100000000000"
-        },
-        {
-          "label": "1 trilhão",
-          "value": "1000000000000"
-        },
         {
           "label": "2 trilhões",
           "value": "2000000000000"
@@ -80,8 +72,7 @@
       ],
       "planetsPerGalaxy": "100000000000",
       "planetsPerGalaxyLabel": "100 bilhões",
-      "note": "É só uma conta para imaginar. Não sabemos quantos planetas existem de verdade, nem se há vida neles.",
-      "conclusion": "Os números abrem nossa imaginação. As distâncias, porém, lembram que olhar não é o mesmo que chegar. O que nos impede de ir além? E estaríamos prontos para isso?"
+      "note": "Esta conta é apenas uma forma de imaginar a imensidão do universo. Não é uma contagem real de planetas e não indica que exista vida neles."
     },
     null,
     null,
@@ -93,67 +84,70 @@
 
 *Uma reflexão sobre o pecado, o julgamento e a criação reservada aos salvos.*
 
-Há perguntas que nascem quando levantamos os olhos para o céu. E se o universo for um presente que Deus já preparou, mas que ainda não estamos prontos para receber? Para imaginar essa possibilidade, vamos começar pela nossa pequena casa nessa imensidão.
+E se o universo for um presente que Deus já preparou, mas que a gente ainda não está pronto pra receber? Essa é a ideia desta reflexão. A viagem começa na nossa rua e vai até onde a imaginação alcança.
 
 ## 1. Nosso pequeno lugar no universo
 
-A Terra é a nossa casa. Ela gira ao redor do Sol, uma estrela que ilumina os nossos dias.
+Outro dia fui pro quintal esfriar a cabeça. Tinha boleto, louça e um monte de problema. Olhei pro céu e pensei: “Vou dar uma volta”. Na imaginação, claro. A gasolina já tá cara aqui na Terra.
 
-Mas o Sol não está sozinho. Ele faz parte de uma galáxia: uma enorme família de estrelas e planetas. **Nossa galáxia se chama Via Láctea.** E ela é apenas uma entre muitas:
+Passei pela Terra, pelo Sol e pelos outros planetas. Tudo isso era o Sistema Solar. Achei grande, até perceber que ele ficava dentro da Via Láctea. E ela era só uma entre tantas galáxias. Pronto. Me perdi sem nem sair de chinelo.
 
-- **Na nossa galáxia:** cerca de [100 a 400 bilhões de estrelas](https://science.nasa.gov/universe/stories/quick-reads/how-big-is-our-galaxy-the-milky-way/) e [pelo menos 100 bilhões de planetas](https://science.nasa.gov/missions/hubble/the-milky-way-contains-at-least-100-billion-planets-according-to-survey/), segundo estimativas.
-- **Na parte do universo que conseguimos observar:** bilhões de galáxias. Algumas estimativas chegam a [2 trilhões](https://www.nasa.gov/missions/roman-space-telescope/nasas-roman-telescope-will-observe-thousands-of-newfound-cosmic-voids/).
+E eu achando meu bairro longe de tudo. Perto do tamanho da criação de Deus, a Terra era um pontinho. E eu, em cima desse pontinho, me achando cheio de razão na discussão do grupo da família.
 
-**Uma pequena Terra. Uma estrela entre bilhões. E tantos mundos além do nosso olhar.**
+Deu vontade de conhecer tudo aquilo. Mas como? Eu já reclamo de viagem sem parada pra lanche.
 
-Quantos planetas poderiam existir em tudo isso? A conta abaixo é uma maneira de imaginar essa grandeza. Ela usa uma suposição, não uma contagem de todos os mundos.
+Voltei pra dentro pensando no tanto de coisa que Deus pode ter preparado. A louça me recebeu de braços abertos.
+
+O que nos impede de ir além? E será que a gente tá pronto pra isso?
 
 ## 2. O pecado e as barreiras de hoje
 
-Entre nossa casa e esses mundos, há um oceano de distância. Nossa vida passa depressa, e não temos meios de viajar até outras galáxias. Podemos observá-las, mas chegar até elas é outra história. O tempo e a distância formam uma barreira real para nós.
+As imagens acima mostram parte do sofrimento que a gente já causa aqui. Pensando nisso, imaginei uma nave pronta pra outro mundo: será que conseguiríamos viajar em paz? Se até pelo banco da janela a gente briga.
 
-Ainda assim, fica outra pergunta: se o caminho se abrisse hoje, o que levaríamos conosco?
+Na fé cristã, **pecado é desobedecer a Deus: fazer o mal ou deixar de fazer o bem**. Ele aparece na mentira, na ganância e na violência. Se chegássemos a outros mundos assim, poderíamos levar o mesmo sofrimento que causamos aqui.
 
-Na fé cristã, pecado é aquilo que nos afasta de Deus e do bem. Ele aparece no egoísmo, na violência e na destruição. Somos capazes de amar e criar, mas ainda ferimos uns aos outros e temos dificuldade para cuidar da nossa própria casa.
+Só que esses lugares ficam longe demais. Depois do Sol, a estrela mais perto da gente é Próxima Centauri. Até a luz, que viaja muito mais rápido que qualquer nave, leva mais de quatro anos pra chegar lá. É daí que vem o nome [ano-luz: a distância que a luz percorre em um ano](https://science.nasa.gov/exoplanets/what-is-a-light-year/). Com as naves de hoje, essa viagem levaria milhares de anos.
 
-Se alcançássemos outros mundos assim, poderíamos levar a eles o mesmo sofrimento.
+Isso ainda é na nossa galáxia. [Andrômeda, a grande galáxia mais próxima](https://www.nasa.gov/universe/galaxies/andromeda-galaxy/), fica a **2,5 milhões de anos-luz**. E a expectativa de vida ao nascer no Brasil foi de [**76,9 anos em 2025**, segundo o IBGE](https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/11/expectativa-de-vida-no-brasil-alcanca-76-9-anos-e-bate-recorde-historico). É uma média. A gente tem pressa; o universo, pelo visto, não.
 
-Nesta hipótese, as barreiras teriam também um sentido de proteção: manter a humanidade pecadora limitada ao seu pequeno lugar, sem espalhar o mal pela criação. As distâncias têm explicações físicas; essa ligação com um propósito de Deus é a interpretação proposta aqui.
+Distância enorme, vida curta: uma barreira natural. Nesta reflexão de fé, imagino que ela proteja a criação de Deus, mantendo a gente por aqui, sem espalhar nosso pecado por outros mundos.
 
-**Antes de receber o presente, precisaríamos ser transformados.**
+A tecnologia melhora, a gente enxerga mais, mas chegar nesses lugares ainda tá fora do alcance. Ver a foto da praia não põe ninguém de férias. Sobre o futuro, a gente não sabe.
 
-Mas quem poderia mudar o que há dentro de nós? É aí que a esperança cristã aponta para Jesus.
+**Antes de arrumar a mala, precisamos arrumar o coração.** E é aí que entra a esperança em Jesus.
 
 ## 3. A volta de Jesus e o fim do mal
 
-Essa esperança está na promessa da volta de Jesus, da ressurreição dos mortos e do julgamento final. Ressurreição significa voltar à vida depois da morte. Pessoas cujas histórias foram interrompidas poderiam viver outra vez.
+Mudar por dentro parece fácil até alguém furar a fila e meu discurso sobre paz mundial mudar junto. A esperança cristã é que Jesus faça em nós uma transformação que vá além das boas intenções.
 
-O julgamento encerraria a história do pecado. Deus poria fim à maldade e estabeleceria novo céu e nova terra, sem morte, dor ou sofrimento. Essa esperança aparece em Apocalipse 21:1 e 21:4.
+A promessa é que ele volte, que os mortos voltem à vida e que Deus encerre o mal no julgamento final. Um novo céu e uma nova terra, sem guerra, fome, morte ou dor (Apocalipse 21:1 e 21:4). Eu ia ficar sem assunto pra reclamar. Finalmente.
 
-Os salvos seriam aqueles resgatados por Deus do pecado e de suas consequências. Essa libertação é chamada de redenção. A promessa é de vida eterna: uma vida com Deus que não acaba.
+Ser salvo é ser resgatado por Deus do pecado e de suas consequências. É a redenção, com a promessa de vida eterna ao lado dele. Aquele “depois a gente se vê” finalmente teria tempo de sobra.
 
-**Uma vida renovada, em uma criação onde o mal já não encontra lugar.**
+Com essa transformação, poderíamos olhar pra criação com vontade de aprender e cuidar.
 
-Assim, a transformação necessária para receber o presente estaria completa. Poderíamos olhar para a criação com o desejo de aprender e cuidar, livres da vontade de destruir ou dominar.
-
-Se a vida continuasse e o mal deixasse de existir, o que nos esperaria além dos horizontes de hoje?
+**E o que será que Deus teria preparado pra gente?**
 
 ## 4. O universo como presente aos salvos
 
-É desse novo começo que nasce a ideia do presente. Depois do julgamento e da ressurreição, os salvos estariam preparados para conhecer mais da obra de Deus, sem levar consigo a maldade que antes carregavam.
+É dessa esperança que nasce a ideia do presente: depois do julgamento e da ressurreição, os salvos estariam prontos pra conhecer mais da criação de Deus.
 
-Nessa criação renovada, as limitações que hoje nos impedem de explorar outros mundos poderiam ser quebradas. A vida curta deixaria de interromper nossas descobertas. O tempo e a distância talvez já não nos limitassem da mesma maneira.
+Hoje, nossa vida é curta e as distâncias são enormes. Na vida eterna, talvez essas barreiras pudessem cair, abrindo caminho pra descobrir outros mundos. Eu já me perco no shopping. Imagina com o universo inteiro pra passear.
 
-Talvez existam outros seres e civilizações: povos com suas próprias histórias e formas de viver. Não sabemos se existem. Mas, se existirem, esta reflexão imagina que só depois do julgamento poderíamos conhecê-los, livres do pecado e sem ameaçar seus mundos.
+Nesse caminho, talvez encontrássemos outros seres e civilizações, com suas próprias histórias e costumes. Não sabemos se existem. Nesta reflexão, só depois do julgamento poderíamos conhecê-los, livres do pecado e prontos pra aprender e cuidar. Eu só espero não passar a viagem inteira acenando pra uma árvore, achando que era o morador.
 
-Seria a alegria de encontrar uma paisagem nunca vista, aprender com outro povo e perceber que ainda há tanto para descobrir. A Bíblia não promete viagens entre galáxias ou esses encontros; essa é a possibilidade que imaginamos a partir da esperança de uma vida renovada.
+A Bíblia não promete essas viagens nem esses encontros. Aqui, imaginamos o que uma vida eterna com Deus poderia reservar: a alegria de conhecer sua obra na companhia dele.
 
-**O universo já estaria preparado. A transformação que faltava seria a nossa.**
+E essa descoberta talvez nunca acabasse. [O universo pode ser infinito; a gente ainda não sabe](https://www.nasa.gov/science-research/astrophysics/how-big-is-space-we-asked-a-nasa-expert-episode-61/). Se for, quem gosta de explorar teria sempre um novo horizonte pela frente. O tédio ia ter dificuldade até pra marcar uma visita.
 
-Não sabemos se o universo tem fim. Mas podemos imaginar uma eternidade em que cada descoberta abra outro horizonte. Conhecer a criação seria também uma forma de nos alegrarmos na companhia do Criador.
+É essa a ideia: uma criação cheia de possibilidades e uma humanidade transformada, capaz de desfrutar dela sem destruir.
 
 **O universo seria o presente.**
 
 **A redenção, o momento de recebê-lo.**
 
 **E a eternidade, a oportunidade de desfrutá-lo.**
+
+Obrigado por chegar até aqui e imaginar essa possibilidade comigo. Essa ideia do universo como presente é apenas uma teoria pessoal, uma reflexão de fé — não uma certeza científica nem uma promessa da Bíblia sobre viagens pelo espaço.
+
+Que a gente busque sempre a Deus, com fé, amor e vontade de fazer o bem. Que Deus abençoe você que está lendo e guie seus passos, hoje e sempre.

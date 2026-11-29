@@ -1,0 +1,5 @@
+{
+  "mode": "built-in image_gen",
+  "asset": "src/assets/nossa-rua-e-casa.webp",
+  "prompt": "Use case: photorealistic-natural\nAsset type: square illustration for the first card of a Brazilian Portuguese cosmic scale, starting at our home and street before zooming out to Earth.\nPrimary request: A familiar modest Brazilian residential street with a welcoming single-storey house as the clear focal point, terracotta tiled roof, simple gate, sidewalk and neighboring houses visible along the street. Eye-level view from across the street, enough street visible to understand the neighborhood. Everyday, warm and relatable, natural late afternoon sunlight, realistic materials, crisp details readable in a small square thumbnail.\nConstraints: imaginary generic neighborhood, not a specific real address; no text, no captions, no logos, no watermark. No cosmic elements. Full square image, not a collage."
+}

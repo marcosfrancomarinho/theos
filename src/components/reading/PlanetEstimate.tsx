@@ -1,13 +1,12 @@
 import { useEffect, useId, useRef, useState } from 'react'
-import type { PlanetCalculation } from './content'
-import { totalPlanets } from './planetMath'
+import type { PlanetCalculation } from '../../content'
+import { totalPlanets } from '../../planetMath'
 
 const SEXTILLION = 10n ** 21n
 
 export function PlanetEstimate({ calculation }: { calculation: PlanetCalculation }) {
-  const [selected, setSelected] = useState(calculation.galaxyOptions.length - 1)
   const [replay, setReplay] = useState(0)
-  const option = calculation.galaxyOptions[selected]
+  const option = calculation.galaxyOptions[0]
   const total = totalPlanets(option.value, calculation.planetsPerGalaxy)
   const units = Number(total / SEXTILLION)
   const [animation, setAnimation] = useState({ phase: 2, count: units })
@@ -44,10 +43,6 @@ export function PlanetEstimate({ calculation }: { calculation: PlanetCalculation
     <p className="estimate-tag">Uma conta para imaginar</p>
     <h2 id={titleId}>{calculation.title}</h2>
     <p className="estimate-intro">{calculation.description}</p>
-    <p className="estimate-choice-label">Quantas galáxias vamos imaginar?</p>
-    <div className="estimate-options" role="group" aria-label="Escolha quantas galáxias imaginar">
-      {calculation.galaxyOptions.map((item, index) => <button type="button" key={item.value} aria-pressed={selected === index} onClick={() => setSelected(index)}>{item.label}</button>)}
-    </div>
     <div className="planet-equation" aria-hidden="true" data-phase={animation.phase}>
       <div className={`equation-part ${animation.phase === 0 ? 'is-counting' : ''}`}><strong>{option.label}</strong><span>de galáxias</span></div>
       <span className="equation-symbol">×</span>

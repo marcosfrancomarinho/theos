@@ -1,54 +1,44 @@
 # Theos
 
-Blog em React, TypeScript, Tailwind CSS 4 e React Router. A publicação “O infinito como presente de Deus” apresenta a versão condensada solicitada pelo autor, com introdução e quatro capítulos independentes.
+Site de reflexões sobre fé e universo, feito com React, TypeScript, Tailwind CSS 4 e React Router.
 
-## Desenvolvimento e validação
+## Desenvolvimento
 
 ```sh
 yarn install
 yarn dev
 yarn build
+yarn lint
 yarn verify:routes
 ```
 
-A verificação renderiza as rotas, confere todos os blocos Markdown (incluindo introdução, listas, citações e destaques), verifica a navegação e compara o texto com o SHA-256 da versão condensada.
+A verificação renderiza as rotas, confere o conteúdo Markdown completo, a navegação, as imagens e o cálculo de planetas. O SHA-256 registra a versão atual do texto; atualize-o ao revisar a publicação.
 
-## Conteúdo
+## Estrutura
 
-Os arquivos em `src/content/publications/*.md` são carregados automaticamente. O front matter entre `---` usa JSON, válido também como YAML. Contém título, subtítulo, autor, slug, categoria, tags, destaque, status e imagens.
+- `src/pages/`: página inicial, apresentação da publicação, leitura dos capítulos e página 404.
+- `src/components/layout/`: rodapé e foco ao navegar.
+- `src/components/reading/`: imagens, sumário, navegação, ajustes de leitura, cálculo e texto.
+- `src/components/effects/`: efeitos de fundo e animações de entrada.
+- `src/content.ts`: tipos, carregamento das publicações, slugs e tempo de leitura.
+- `src/content/publications/`: publicações em Markdown com metadados JSON entre `---`.
+- `src/assets/`: imagens WebP importadas pelos componentes.
+- `public/images/`: capas e imagens dos capítulos em WebP, com registros dos prompts.
+- `src/App.tsx`: rotas e composição geral do site.
+- `src/App.css` e `src/index.css`: estilos responsivos e estilos globais.
 
-Os títulos dos capítulos aceitam `## N. Título` ou `## Capítulo N — Título`. O texto anterior ao primeiro capítulo é a introdução, exibida no início da primeira página de leitura. Um separador `---` após os capítulos permite informações finais opcionais. O tempo de leitura é calculado a 200 palavras por minuto, sem cortar o conteúdo para atingir uma duração fixa.
+## Conteúdo e leitura
 
-Cada item de `chapterImages` tem `src`, `alt`, `caption` e `source`. `chapterRedirects` mapeia endereços antigos para os slugs atuais.
+Os títulos dos capítulos aceitam `## N. Título` ou `## Capítulo N — Título`. O texto anterior ao primeiro capítulo é a introdução. Um separador `---` após os capítulos permite um encerramento adicional. O tempo de leitura é calculado a 200 palavras por minuto.
 
-## Leitura
+A capa abre o primeiro capítulo. A página inicial evita repetir o card quando existe apenas uma publicação. Cada capítulo tem URL própria, navegação anterior/próximo e sumário. O menu “Aa” permite mudar a fonte, ativar modo foco e copiar o link. As imagens principais podem ser ampliadas. Há suporte a teclado, gestos na imagem e preferência por movimento reduzido.
 
-A capa abre diretamente o primeiro capítulo. Cada capítulo mantém sua URL e o texto completo em uma área com rolagem. A imagem fica separada do título e do texto; créditos aparecem abaixo dela. O layout não possui navbar superior.
+Em celulares e tablets na vertical, imagem e texto ficam empilhados. Os controles respeitam a área segura da tela. A fonte Manrope é local; Chakra Petch vem do Google Fonts, com alternativa local.
 
-O sumário e os ajustes ficam recolhidos. O menu “Aa” permite alterar o tamanho da fonte, ativar modo foco e copiar o link. Há navegação anterior/próximo, pontos de capítulo, teclas esquerda/direita e gesto horizontal sobre a imagem. Fotografias e ilustrações podem ser ampliadas. As animações respeitam `prefers-reduced-motion`.
+O primeiro capítulo apresenta a sequência casa → Terra → Sistema Solar → Via Láctea → universo. A conta interativa usa um cenário hipotético de 2 trilhões de galáxias e 100 bilhões de planetas por galáxia, calculado com BigInt. Não é uma contagem real de planetas.
 
-No celular, imagem e texto ficam empilhados, com controles na base e suporte à área segura da tela. Os títulos usam Chakra Petch pelo Google Fonts; Manrope é servida localmente e também funciona como alternativa.
+As imagens são ilustrações criadas com IA, identificadas nas legendas. Os registros de prompts ficam em `public/images/*.json`.
 
 ## Hospedagem
 
-Publique `dist/` com fallback para `index.html`. O arquivo `public/_redirects` fornece a regra para hospedagens compatíveis. Outros servidores precisam de uma reescrita equivalente para permitir acesso direto aos capítulos.
-
-## Imagens
-
-Há observações astronômicas da NASA, ESA/Webb e ESO, e ilustrações identificadas nas legendas. As imagens externas dependem de internet.
-
-As artes religiosas e a visualização da imensidão do universo foram criadas com a ferramenta integrada image_gen e salvas em:
-
-- `public/images/deus-e-universo.png`
-- `public/images/deus-e-terra.png`
-- `public/images/universo-imensidao.png`
-- `public/images/terra-noite-e-aurora.png`
-- `public/images/horizonte-da-eternidade.png`
-
-Os prompts completos estão em `public/images/illustrations.json` e `public/images/chapter-revisions.json`. São representações simbólicas, não fotografias astronômicas.
-
-As animações incluem transições de página, revelação de parágrafos ao rolar, brilhos de fundo, menus com entrada suave e efeitos nos controles. A preferência de movimento reduzido desativa esses efeitos e mantém todo o texto visível.
-
-O primeiro capítulo apresenta a escala Terra → Sistema Solar → Via Láctea → universo observável, com estimativas de estrelas, planetas e galáxias e links para as fontes da NASA.
-
-O primeiro capítulo inclui uma conta interativa com três cenários de galáxias. Os operandos e o resultado são destacados em sequência; o leitor pode comparar quantidades e repetir a animação. A multiplicação usa BigInt para evitar arredondamentos. `chapterCalculations` guarda as opções e explicações no front matter do Markdown. O resultado é identificado como cenário hipotético.
+Publique `dist/` com fallback para `index.html`. O arquivo `public/_redirects` inclui a regra para serviços compatíveis. Outros servidores precisam de reescrita equivalente para permitir acesso direto aos capítulos.

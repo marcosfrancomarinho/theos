@@ -1,0 +1,20 @@
+{
+  "mode": "built-in image_gen",
+  "images": [
+    {
+      "key": "guerra",
+      "prompt": "Use case: photorealistic-natural. Asset type: square editorial-style AI illustration for a reflective chapter about suffering. Primary request: a deserted residential street damaged by war, broken buildings and rubble, distant smoke, subdued daylight, human scale, sober and compassionate tone. Clearly show the consequences of war without combat. Constraints: no people, no bodies, no injuries, no blood, no weapons, no flags, no text, no logos, no watermark. Not a depiction of a specific real conflict. One square image.",
+      "asset": "src/assets/guerra.webp"
+    },
+    {
+      "key": "fome",
+      "prompt": "Use case: photorealistic-natural. Asset type: square editorial-style AI illustration for a reflective chapter about suffering. Primary request: an almost empty simple kitchen in a modest home, a worn wooden table with one empty ceramic plate and spoon, open cupboard with bare shelves in the background, soft natural window light, sober compassionate tone conveying hunger and lack of food. Constraints: no people, no text, no logos, no watermark. Not a depiction of a specific real event. One square image.",
+      "asset": "src/assets/fome.webp"
+    },
+    {
+      "key": "ganancia",
+      "asset": "src/assets/ganancia.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: square editorial-style AI illustration for a reflective chapter about sin and suffering. Primary request: a close view of anonymous adult hands selfishly pulling a large heap of coins and bundles of generic banknotes toward themselves across a worn wooden table, while another adult's open empty hand reaches from the opposite side. Clearly convey greed, hoarding and refusal to share. Sober compassionate tone, realistic hands and textures, subdued natural side lighting, composition readable as a small square thumbnail. Constraints: no faces, no readable currency text, no logos, no captions, no watermark. A symbolic scene, not a specific real event. One square image."
+    }
+  ]
+}

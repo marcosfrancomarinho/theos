@@ -239,11 +239,6 @@
   resolved "https://registry.yarnpkg.com/@fontsource-variable/cormorant-garamond/-/cormorant-garamond-5.3.0.tgz#1de533f7bb4eda312e8d2d341db5f06ca0616e99"
   integrity sha512-rgZJ/5w3hi60swAPnrOXpZf5wEH6NTrvm4H8D9Y4b1QIFUqlX14eM3QTMU/eAznjfh0eXpO1QUqsFhiy58aoMg==
 
-"@fontsource-variable/lora@^5.3.0":
-  version "5.3.0"
-  resolved "https://registry.yarnpkg.com/@fontsource-variable/lora/-/lora-5.3.0.tgz#a95e1aa6e2d35461f3b0f48377efae7d93a9ba92"
-  integrity sha512-2ph8KiZ8Bn141hWuC3ErtpJ+Ui8p2MJQn8TJNRSRmLmnCIOCtHfiBM9R7WLRPeUG/q6hXyHOxWQ8DvRSX+ixvQ==
-
 "@fontsource-variable/manrope@^5.3.0":
   version "5.3.0"
   resolved "https://registry.yarnpkg.com/@fontsource-variable/manrope/-/manrope-5.3.0.tgz#da97b427a854b8169141364b8080a9e5f3922518"
